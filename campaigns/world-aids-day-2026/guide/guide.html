@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>HIV in 2026: A Community Guide | Napoleon Healthcare Foundation</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --navy: #102a43; --teal: #0f7f8a; --deep: #075b66; --sky: #e8f7f8; --pale: #f6fbfb;
+    --red: #c8102e; --rose: #fbe9ec; --ink: #1d2b38; --muted: #5d7285; --line: #d9eaed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: "Liberation Sans", Arial, sans-serif; color: var(--ink); font-size: 11.6pt; line-height: 1.5;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 20mm 18mm 22mm; }
+  .page:last-child { page-break-after: auto; }
+  h1, h2, h3 { font-family: "DejaVu Serif", Georgia, serif; color: var(--navy); line-height: 1.2; }
+  h2 { font-size: 23pt; margin-bottom: 3mm; padding-right: 18mm; }
+  .lead { padding-right: 16mm; }
+  h3 { font-size: 13pt; margin: 5mm 0 2mm; color: var(--deep); }
+  p { margin-bottom: 3mm; }
+  .kicker { font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: var(--red); font-weight: 700; margin-bottom: 2mm; }
+  .lead { font-size: 12.6pt; color: var(--muted); margin-bottom: 6mm; }
+  strong { color: var(--navy); }
+  ul.clean { list-style: none; }
+  ul.clean li { padding-left: 6mm; position: relative; margin-bottom: 2mm; }
+  ul.clean li::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: var(--teal); }
+  .footer { position: absolute; left: 18mm; right: 18mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 8.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 2.5mm; }
+  .footer b { color: var(--red); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+  .card { background: var(--pale); border: 1px solid var(--line); border-radius: 4mm; padding: 5mm; }
+  .card h3 { margin-top: 0; }
+  .card.red { background: var(--rose); border-color: #f3c7cf; }
+  .card.navy { background: var(--navy); color: #fff; border: none; }
+  .card.navy h3, .card.navy strong { color: #fff; }
+  .callout { border-left: 2mm solid var(--red); background: var(--rose); padding: 4mm 5mm; border-radius: 0 3mm 3mm 0; margin: 4mm 0; font-size: 12pt; }
+  .callout.teal { border-color: var(--teal); background: var(--sky); }
+  .icon { width: 14mm; height: 14mm; flex: none; }
+  .icon-row { display: flex; gap: 3mm; align-items: flex-start; margin-bottom: 3.4mm; }
+  .icon-row p { margin: 0; }
+  .tile { text-align: center; padding: 3.5mm 2mm; border-radius: 3mm; background: #fff; border: 1px solid var(--line); font-size: 10pt; line-height: 1.3; }
+  .tile svg { width: 13mm; height: 13mm; display: block; margin: 0 auto 1.5mm; }
+  .tile.no { border-color: #b9dfe3; }
+  .tile.yes { border-color: #f3c7cf; }
+  .steps { counter-reset: s; }
+  .step { display: flex; gap: 4mm; margin-bottom: 4mm; align-items: flex-start; }
+  .step .n { counter-increment: s; flex: none; width: 10mm; height: 10mm; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700;
+             display: flex; align-items: center; justify-content: center; font-size: 12pt; }
+  .step .n::before { content: counter(s); }
+  .step p { margin: 0; }
+  .photo { width: 100%; border-radius: 4mm; object-fit: cover; display: block; }
+  .caption { font-size: 8.5pt; color: var(--muted); margin-top: 1.5mm; }
+  .stat { text-align: center; }
+  .stat .big { font-family: "DejaVu Serif", serif; font-size: 22pt; font-weight: 700; color: var(--red); line-height: 1.1; }
+  .stat .small { font-size: 9.5pt; color: var(--muted); line-height: 1.3; margin-top: 1mm; }
+  table.mf { width: 100%; border-collapse: separate; border-spacing: 0 1.8mm; font-size: 10.4pt; }
+  table.mf td { padding: 2.4mm 4mm; vertical-align: top; }
+  table.mf td.myth { background: var(--rose); border-radius: 3mm 0 0 3mm; width: 42%; }
+  table.mf td.fact { background: var(--sky); border-radius: 0 3mm 3mm 0; }
+  table.mf .lbl { font-size: 8pt; font-weight: 700; letter-spacing: .1em; display: block; margin-bottom: .6mm; }
+  table.mf .myth .lbl { color: var(--red); } table.mf .fact .lbl { color: var(--deep); }
+  .refs { font-size: 8.2pt; line-height: 1.4; color: var(--ink); }
+  .refs p { margin-bottom: 1.6mm; padding-left: 5mm; text-indent: -5mm; }
+  /* cover */
+  .cover { background: var(--navy); color: #fff; padding: 0; }
+  .cover .top { padding: 16mm 18mm 0; display: flex; justify-content: space-between; align-items: center; }
+  .cover .logo { background: #fff; border-radius: 4mm; padding: 2mm; width: 30mm; }
+  .cover .logo img { width: 100%; display: block; }
+  .cover .date { font-size: 10pt; letter-spacing: .16em; text-transform: uppercase; color: #9fd6dc; text-align: right; }
+  .cover .title { padding: 10mm 18mm 0 18mm; position: relative; z-index: 2; }
+  .cover h1 { color: #fff; font-size: 34pt; line-height: 1.1; margin: 3mm 0 5mm; max-width: 135mm; }
+  .cover .sub { font-size: 14pt; color: #cfe9ec; max-width: 120mm; }
+  .cover .theme { display: inline-block; margin-top: 7mm; background: var(--red); color: #fff; padding: 2.6mm 5mm; border-radius: 10mm; font-weight: 700; font-size: 11.5pt; }
+  .cover .ribbon { position: absolute; right: 10mm; top: 52mm; width: 62mm; z-index: 1; }
+  .cover .hero { position: absolute; left: 0; right: 0; bottom: 0; height: 112mm; }
+  .cover .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--navy) 0%, rgba(16,42,67,.15) 38%, rgba(16,42,67,.0) 60%, rgba(16,42,67,.85) 100%); }
+  .cover .hero .cap { position: absolute; left: 18mm; right: 18mm; bottom: 8mm; font-size: 9pt; color: #e8f7f8; display: flex; justify-content: space-between; }
+  .band { position: absolute; left: 0; right: 0; top: 0; height: 5mm; background: linear-gradient(90deg, var(--teal), var(--navy)); }
+  .pageicon { position: absolute; right: 18mm; top: 16mm; width: 13mm; opacity: .95; }
+</style>
+</head>
+<body>
+
+<!-- reusable icons -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="ribbon" viewBox="0 0 100 160">
+      <path d="M50 8c-17 0-28 13-28 29 0 14 9 29 19 43L12 140l20 12 18-39 18 39 20-12-29-60c10-14 19-29 19-43C78 21 67 8 50 8zm0 18c7 0 11 5 11 12 0 8-5 17-11 26-6-9-11-18-11-26 0-7 4-12 11-12z" fill="#c8102e"/>
+    </symbol>
+    <symbol id="i-hug" viewBox="0 0 48 48"><circle cx="17" cy="11" r="5" fill="#0f7f8a"/><circle cx="31" cy="11" r="5" fill="#102a43"/><path d="M8 40c0-10 4-18 9-18s7 5 7 5 2-5 7-5 9 8 9 18" fill="none" stroke="#0f7f8a" stroke-width="3.5" stroke-linecap="round"/><path d="M14 28c4 5 16 5 20 0" fill="none" stroke="#102a43" stroke-width="3.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 48 48"><path d="M10 14h22v14a11 11 0 0 1-22 0z" fill="#0f7f8a"/><path d="M32 18h4a5 5 0 0 1 0 10h-4" fill="none" stroke="#0f7f8a" stroke-width="3.5"/><path d="M8 44h28" stroke="#102a43" stroke-width="3.5" stroke-linecap="round"/><path d="M16 4c-2 3 2 4 0 7M23 4c-2 3 2 4 0 7" stroke="#9fd6dc" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-mosquito" viewBox="0 0 48 48"><ellipse cx="24" cy="26" rx="4" ry="11" fill="#102a43"/><ellipse cx="15" cy="17" rx="8" ry="4" fill="#9fd6dc" transform="rotate(-25 15 17)"/><ellipse cx="33" cy="17" rx="8" ry="4" fill="#9fd6dc" transform="rotate(25 33 17)"/><path d="M24 15V6M20 30l-9 8M28 30l9 8M20 24l-10 2M28 24l10 2" stroke="#102a43" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-toilet" viewBox="0 0 48 48"><rect x="12" y="4" width="14" height="14" rx="2" fill="#0f7f8a"/><path d="M8 20h32c0 9-6 14-12 15v9H18v-9C12 34 8 29 8 20z" fill="#102a43"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 48 48"><path d="M6 26l10-8h12l8 6 6-2v12l-8 4H18l-12-6z" fill="#0f7f8a"/><path d="M20 22l8 5c2 1 1 4-2 3l-8-3" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 48 48"><path d="M4 34h40M4 26h40v8M4 18v20M44 26v12" stroke="#102a43" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="12" cy="21" r="4" fill="#c8102e"/><path d="M18 18h20a4 4 0 0 1 4 4v4H18z" fill="#c8102e" opacity=".8"/></symbol>
+    <symbol id="i-blade" viewBox="0 0 48 48"><rect x="6" y="18" width="36" height="12" rx="2" fill="#c8102e"/><rect x="16" y="22" width="16" height="4" rx="2" fill="#fff"/><path d="M10 38l28-28" stroke="#102a43" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 48 48"><circle cx="18" cy="12" r="6" fill="#102a43"/><path d="M8 44c0-12 4-22 10-22s10 6 10 12" fill="#102a43"/><circle cx="32" cy="28" r="5" fill="#c8102e"/><path d="M26 44c0-6 3-10 6-10s6 4 6 10z" fill="#c8102e"/></symbol>
+    <symbol id="i-blood" viewBox="0 0 48 48"><path d="M24 4C18 14 12 21 12 29a12 12 0 0 0 24 0c0-8-6-15-12-25z" fill="#c8102e"/><path d="M18 30a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-test" viewBox="0 0 48 48"><rect x="16" y="4" width="16" height="40" rx="4" fill="#fff" stroke="#102a43" stroke-width="3"/><rect x="20" y="12" width="8" height="12" rx="1.5" fill="#e8f7f8" stroke="#0f7f8a" stroke-width="2"/><path d="M20 16h8M20 20h8" stroke="#0f7f8a" stroke-width="1.6"/><circle cx="24" cy="34" r="3.5" fill="#0f7f8a"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 48 48"><rect x="12" y="10" width="24" height="32" rx="4" fill="#0f7f8a"/><rect x="10" y="4" width="28" height="8" rx="2" fill="#102a43"/><rect x="16" y="18" width="16" height="14" rx="2" fill="#fff"/><path d="M20 25h8M24 21v8" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="32" rx="4" fill="#fff" stroke="#102a43" stroke-width="3"/><path d="M6 18h36" stroke="#102a43" stroke-width="3"/><path d="M15 6v8M33 6v8" stroke="#102a43" stroke-width="3" stroke-linecap="round"/><path d="M15 29l5 5 10-10" stroke="#0f7f8a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 42S5 30 5 17A10 10 0 0 1 24 12a10 10 0 0 1 19 5c0 13-19 25-19 25z" fill="#c8102e"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 11-7 19-16 22C15 41 8 33 8 22V10z" fill="#0f7f8a"/><path d="M17 23l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-vial" viewBox="0 0 48 48"><rect x="17" y="12" width="14" height="30" rx="3" fill="#e8f7f8" stroke="#102a43" stroke-width="3"/><rect x="15" y="5" width="18" height="8" rx="2" fill="#c8102e"/><rect x="20" y="24" width="8" height="15" rx="1.5" fill="#0f7f8a"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="#fff" stroke="#c8102e" stroke-width="3.5"/><path d="M24 12v13l8 5" stroke="#102a43" stroke-width="3.5" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-people" viewBox="0 0 48 48"><circle cx="16" cy="14" r="6" fill="#0f7f8a"/><circle cx="33" cy="14" r="6" fill="#102a43"/><path d="M4 42c0-10 5-16 12-16s12 6 12 16zM22 42c0-9 4-16 11-16s11 7 11 16z" fill="#0f7f8a" opacity=".85"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 48 48"><path d="M6 8h36v24H20l-9 8v-8H6z" fill="#0f7f8a"/><path d="M13 17h22M13 24h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 48 48"><rect x="9" y="21" width="30" height="22" rx="4" fill="#102a43"/><path d="M15 21v-6a9 9 0 0 1 18 0v6" stroke="#102a43" stroke-width="4" fill="none"/><circle cx="24" cy="31" r="3.5" fill="#9fd6dc"/></symbol>
+    <symbol id="i-pray" viewBox="0 0 48 48"><path d="M24 6c-3 6-9 14-9 22v12h7V26c0-3 1-6 2-8 1 2 2 5 2 8v14h7V28c0-8-6-16-9-22z" fill="#0f7f8a"/><path d="M10 44h28" stroke="#102a43" stroke-width="3.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-food" viewBox="0 0 48 48"><ellipse cx="24" cy="32" rx="18" ry="8" fill="#102a43"/><ellipse cx="24" cy="29" rx="14" ry="5" fill="#0f7f8a"/><circle cx="18" cy="27" r="3" fill="#c8102e"/><circle cx="27" cy="26" r="2.5" fill="#9fd6dc"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 48 48"><rect x="13" y="3" width="22" height="42" rx="4" fill="#102a43"/><rect x="16" y="8" width="16" height="28" rx="1.5" fill="#e8f7f8"/><circle cx="24" cy="40" r="2" fill="#9fd6dc"/><path d="M19 16h10M19 21h7" stroke="#0f7f8a" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-hospital" viewBox="0 0 48 48"><rect x="6" y="14" width="36" height="30" rx="2" fill="#e8f7f8" stroke="#102a43" stroke-width="3"/><rect x="18" y="30" width="12" height="14" fill="#102a43"/><path d="M24 18v10M19 23h10" stroke="#c8102e" stroke-width="3.5" stroke-linecap="round"/><path d="M4 14l20-10 20 10" stroke="#102a43" stroke-width="3" fill="none" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tent" viewBox="0 0 48 48"><path d="M4 40L24 8l20 32z" fill="#0f7f8a"/><path d="M24 8v32M18 40l6-12 6 12" stroke="#fff" stroke-width="2.4" fill="none"/><path d="M2 42h44" stroke="#102a43" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-condom" viewBox="0 0 48 48"><rect x="7" y="7" width="34" height="34" rx="6" fill="#0f7f8a"/><circle cx="24" cy="24" r="10" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="5" fill="none" stroke="#9fd6dc" stroke-width="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#0f7f8a"/><path d="M14 25l7 7 13-14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#c8102e"/><path d="M16 16l16 16M32 16L16 32" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="top">
+    <div class="logo"><img src="img/logo.png" alt="Napoleon Healthcare Foundation logo"></div>
+    <div class="date">World AIDS Day<br>1 December 2026</div>
+  </div>
+  <svg class="ribbon" viewBox="0 0 100 160"><use href="#ribbon"/></svg>
+  <div class="title">
+    <div class="kicker" style="color:#ff8fa0">A free community guide</div>
+    <h1>HIV in 2026: Testing, Treatment and Living Well</h1>
+    <p class="sub">Clear, practical answers for families, young people, mothers and community leaders across Nigeria.</p>
+    <div class="theme">Ending AIDS starts with access</div>
+  </div>
+  <div class="hero">
+    <img src="img/tent.jpg" alt="Napoleon Healthcare Foundation community health outreach">
+    <div class="cap"><span>Napoleon Healthcare Foundation community health outreach, Delta State</span><span>napoleonhealthcarefoundation.org</span></div>
+  </div>
+</section>
+
+<!-- 2. WELCOME + KEY FACTS -->
+<section class="page">
+  <div class="band"></div>
+  <div class="kicker">Welcome</div>
+  <h2>Why this guide, and why now</h2>
+  <p class="lead">HIV is no longer a death sentence. With a test, treatment and support, people living with HIV can live long, healthy lives and have HIV-free children. The challenge today is <strong>access</strong>: reaching a test, a result and a clinic without fear, cost or shame.</p>
+  <p>This year's World AIDS Day theme, <em>"Ending AIDS starts with access"</em>, reminds us that science has given us the tools. What remains is making sure everyone can use them, including people in rural and riverine communities, women, young people and those who have stopped treatment. Reduced international funding for HIV programmes since 2025 makes it even more important that families, communities and local health services act together.</p>
+
+  <div class="grid3" style="margin:7mm 0 8mm">
+    <div class="card stat"><div class="big">32.1m</div><div class="small">people worldwide are on HIV treatment</div></div>
+    <div class="card stat"><div class="big">5m</div><div class="small">people living with HIV do not know they have it</div></div>
+    <div class="card stat"><div class="big">~2m</div><div class="small">Nigerians are estimated to be living with HIV</div></div>
+  </div>
+  <p class="caption" style="margin-top:-5mm;margin-bottom:7mm">Global figures for 2025: UNAIDS (2026). Nigeria estimate: UNAIDS and NACA reports.</p>
+
+  <h3>What is inside</h3>
+  <div class="grid2" style="gap:3mm 8mm;font-size:11pt">
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-heart"/></svg><p><strong>HIV in two minutes</strong><br>What it is, how it spreads, how it does not</p></div>
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-test"/></svg><p><strong>Getting tested</strong><br>Where, how, and what happens</p></div>
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-pill"/></svg><p><strong>Treatment and U = U</strong><br>Starting and staying on treatment</p></div>
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-baby"/></svg><p><strong>Mothers and babies</strong><br>Every baby can be born HIV-free</p></div>
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-shield"/></svg><p><strong>Prevention options</strong><br>Condoms, PrEP, PEP and the new injection</p></div>
+    <div class="icon-row"><svg class="icon" style="width:9mm;height:9mm"><use href="#i-people"/></svg><p><strong>Ending stigma</strong><br>Myths, facts and how to support</p></div>
+  </div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>2</b></span></div>
+</section>
+
+<!-- 3. HIV IN TWO MINUTES -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-heart"/></svg>
+  <div class="kicker">The basics</div>
+  <h2>HIV in two minutes</h2>
+  <p style="padding-right:16mm"><strong>HIV (human immunodeficiency virus)</strong> attacks the body's defence system. Without treatment, the defences slowly weaken over several years, and the body can no longer fight infections such as tuberculosis. That late stage is called <strong>AIDS</strong>.</p>
+  <p>With treatment, HIV is controlled, the body's defences recover, and AIDS is prevented. <strong>Most people with HIV feel and look completely well for years</strong>, which is why testing is the only way to know.</p>
+
+  <h3>How HIV is passed on</h3>
+  <div class="grid3" style="grid-template-columns:repeat(4,1fr);gap:3mm">
+    <div class="tile yes"><svg><use href="#i-bed"/></svg>Sex without a condom</div>
+    <div class="tile yes"><svg><use href="#i-blade"/></svg>Sharing needles, blades or sharp tools</div>
+    <div class="tile yes"><svg><use href="#i-baby"/></svg>Mother to baby, if the mother is not on treatment</div>
+    <div class="tile yes"><svg><use href="#i-blood"/></svg>Unscreened blood transfusion</div>
+  </div>
+
+  <h3 style="margin-top:7mm">HIV is <span style="color:var(--red)">not</span> passed on by</h3>
+  <div class="grid3" style="grid-template-columns:repeat(4,1fr);gap:3mm">
+    <div class="tile no"><svg><use href="#i-hug"/></svg>Hugging, kissing or living together</div>
+    <div class="tile no"><svg><use href="#i-cup"/></svg>Sharing plates, cups or food</div>
+    <div class="tile no"><svg><use href="#i-hand"/></svg>Shaking hands or working together</div>
+    <div class="tile no"><svg><use href="#i-mosquito"/></svg>Mosquito or insect bites</div>
+    <div class="tile no"><svg><use href="#i-toilet"/></svg>Toilets, baths or swimming</div>
+    <div class="tile no"><svg><use href="#i-heart"/></svg>Sweat, tears or saliva</div>
+    <div class="tile no"><svg><use href="#i-pray"/></svg>Worshipping, eating or praying together</div>
+    <div class="tile no"><svg><use href="#i-pill"/></svg>Sex with a partner whose virus is undetectable</div>
+  </div>
+
+  <div class="callout teal" style="margin-top:7mm"><strong>Remember:</strong> you cannot tell whether someone has HIV by looking at them. A quick test is the only way to know.</div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>3</b></span></div>
+</section>
+
+<!-- 4. TESTING -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-test"/></svg>
+  <div class="kicker">Step one</div>
+  <h2>Know your status: getting tested</h2>
+  <p class="lead">An HIV test is quick, confidential and free in government health facilities. Results from a rapid test are usually ready the same day.</p>
+
+  <div class="grid2" style="grid-template-columns:1.15fr 1fr;align-items:start">
+    <div class="steps">
+      <h3 style="margin-top:0">What happens at a test</h3>
+      <div class="step"><div class="n"></div><p><strong>A private talk.</strong> A trained counsellor explains the test and asks for your consent. You can ask any question.</p></div>
+      <div class="step"><div class="n"></div><p><strong>A finger-prick.</strong> A tiny drop of blood is taken. It takes a few seconds.</p></div>
+      <div class="step"><div class="n"></div><p><strong>Your result.</strong> Usually within 20 to 30 minutes. A reactive result is always confirmed with further tests before a diagnosis is made.</p></div>
+      <div class="step"><div class="n"></div><p><strong>Next steps.</strong> If negative, you learn how to stay negative. If positive, you are linked to treatment the same day where possible.</p></div>
+    </div>
+    <div>
+      <img class="photo" src="img/busy.jpg" style="height:62mm" alt="Community members at an NHF outreach">
+      <p class="caption">Community outreaches bring health checks closer to home. (NHF outreach, Ogbe-Ijaw)</p>
+      <div class="card" style="margin-top:4mm;padding:4mm">
+        <div class="icon-row" style="margin:0"><svg class="icon" style="width:10mm;height:10mm"><use href="#i-lock"/></svg><p style="font-size:10.5pt"><strong>Your result is private.</strong> Health workers are bound by confidentiality. Nobody is told without your permission.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Who should test?</h3>
+  <ul class="clean">
+    <li><strong>Everyone</strong> at least once, and every year if you are sexually active with more than one partner or a partner whose status you do not know.</li>
+    <li><strong>Every pregnant woman</strong> at her first antenatal visit, and again later in pregnancy and while breastfeeding as advised.</li>
+    <li><strong>Couples</strong> planning marriage or a baby, ideally testing together.</li>
+    <li>Anyone with <strong>tuberculosis, another sexually transmitted infection</strong>, or frequent unexplained illness.</li>
+  </ul>
+  <div class="callout"><strong>Recent risk?</strong> A test may not detect HIV for some weeks after infection (the "window period"). If you had a recent risk, test now and again as the health worker advises. If the risk was within the last 72 hours, ask urgently about <strong>PEP</strong> (page 8).</div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>4</b></span></div>
+</section>
+
+<!-- 5. POSITIVE RESULT + U=U -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-pill"/></svg>
+  <div class="kicker">Step two</div>
+  <h2>If your result is positive</h2>
+  <p class="lead">Take a deep breath. A positive result today means a long, full life is possible, as long as you start treatment and stay on it.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Treatment is free and it works</h3>
+      <p style="margin:0">Antiretroviral therapy (ART) is usually one small tablet a day. It is free in government ART clinics. Starting early, ideally on the same day or within days of diagnosis, protects your health best.</p>
+    </div>
+    <div class="card">
+      <h3>What to expect at the clinic</h3>
+      <p style="margin:0">You will meet a doctor and an adherence counsellor, have some baseline checks, receive your medicine, and get a schedule for refills and blood tests. Bring a trusted supporter if you wish.</p>
+    </div>
+  </div>
+
+  <div class="card navy" style="margin-top:7mm;display:flex;gap:7mm;align-items:center">
+    <div style="font-family:'DejaVu Serif',serif;font-size:44pt;font-weight:700;color:#ff8fa0;line-height:1;flex:none">U = U</div>
+    <div>
+      <h3 style="margin-top:0">Undetectable = Untransmittable</h3>
+      <p style="margin:0">When treatment brings the virus down so low that a viral load test cannot detect it (usually within six months), and it stays that way, <strong>HIV cannot be passed on to a sexual partner</strong>. This is backed by large international studies.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:7mm">Your viral load test</h3>
+  <div class="icon-row"><svg class="icon"><use href="#i-cal"/></svg><p>A <strong>viral load test</strong> measures how much virus is in your blood. It tells you and your doctor that the treatment is working. Ask when your next one is due and what your result means.</p></div>
+  <div class="icon-row"><svg class="icon"><use href="#i-people"/></svg><p><strong>Telling others is your choice.</strong> Many people choose to tell a partner or one trusted person. Your counsellor can help you plan how, and can support partner testing.</p></div>
+  <div class="icon-row"><svg class="icon"><use href="#i-chat"/></svg><p><strong>Join a support group.</strong> Meeting others living with HIV reduces fear and helps you stay on treatment. Ask your clinic about support groups near you.</p></div>
+  <div class="card" style="margin-top:3mm;padding:4mm 5mm">
+    <h3 style="margin-top:0">Questions to ask at your first clinic visit</h3>
+    <div class="grid2" style="gap:1mm 6mm;font-size:10.8pt">
+      <ul class="clean"><li>When and how should I take my medicine?</li><li>What side effects might I notice?</li><li>When is my next refill and viral load test?</li></ul>
+      <ul class="clean"><li>How can my partner and children get tested?</li><li>Who do I call if I have a problem?</li><li>Is there a support group I can join?</li></ul>
+    </div>
+  </div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>5</b></span></div>
+</section>
+
+<!-- 6. STAYING ON TREATMENT -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-cal"/></svg>
+  <div class="kicker">Step three</div>
+  <h2>Staying on treatment for life</h2>
+  <p class="lead">HIV medicine works only when it is taken every day. Stopping, even for a few weeks, lets the virus come back and can make the medicine stop working.</p>
+
+  <div class="card red" style="display:flex;gap:5mm;align-items:center;margin-bottom:6mm">
+    <svg class="icon" style="width:18mm;height:18mm"><use href="#i-pray"/></svg>
+    <div>
+      <h3 style="margin-top:0;color:var(--red)">Faith and treatment can walk together</h3>
+      <p style="margin:0">Prayer gives strength and hope. HIV medicine keeps the virus down. <strong>Keep praying, and never stop your drugs</strong> because of a promise of healing, herbal mixtures or advice from anyone other than your clinic. If you feel well, it is the medicine working.</p>
+    </div>
+  </div>
+
+  <h3>Tips that help</h3>
+  <div class="grid2" style="gap:2mm 7mm">
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-clock"/></svg><p>Take your tablet at the <strong>same time every day</strong>; link it to a daily habit such as brushing your teeth.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-phone"/></svg><p>Set a <strong>phone alarm</strong> and keep a few days' supply with you when travelling.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-cal"/></svg><p><strong>Collect refills before you run out.</strong> Ask about longer refills or community pick-up if travel is hard.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-food"/></svg><p><strong>Eat well</strong>, avoid alcohol and smoking, and stay active.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-chat"/></svg><p><strong>Side effects?</strong> Most are mild and settle. Talk to your clinic; do not stop on your own.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:11mm;height:11mm"><use href="#i-hospital"/></svg><p><strong>Moving or your clinic changed?</strong> Ask for a transfer letter so another ART clinic can continue your care.</p></div>
+  </div>
+
+  <div class="callout"><strong>Missed doses or stopped treatment?</strong> Do not be ashamed and do not wait. Go back to any ART clinic. Health workers will welcome you and help you restart safely.</div>
+  <div class="card" style="margin-top:4mm">
+    <h3 style="margin-top:0">My medicine week <span style="font-family:'Liberation Sans';font-size:10pt;color:var(--muted);font-weight:400">(print this page and tick each day you take your medicine)</span></h3>
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:3mm"><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Mon</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Tue</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Wed</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Thu</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Fri</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Sat</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div><div style="text-align:center"><div style="font-size:9pt;color:var(--muted);margin-bottom:1.5mm">Sun</div><div style="height:11mm;border:1.6px solid var(--teal);border-radius:2.5mm;background:#fff"></div></div></div>
+    <p style="font-size:10pt;margin:3mm 0 0">My medicine time: ____________ &nbsp;&nbsp; Next refill date: ____________ &nbsp;&nbsp; Next viral load: ____________</p>
+  </div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>6</b></span></div>
+</section>
+
+<!-- 7. MOTHERS AND BABIES -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-baby"/></svg>
+  <div class="kicker">Mothers and babies</div>
+  <h2>Every baby can be born HIV-free</h2>
+  <p class="lead">Without treatment, a mother living with HIV can pass the virus to her baby in pregnancy, at birth or through breastfeeding. With treatment, that risk becomes very small.</p>
+
+  <div class="steps">
+    <div class="step"><div class="n"></div><p><strong>Test early in pregnancy.</strong> HIV testing is part of routine antenatal care. Encourage your partner to test too.</p></div>
+    <div class="step"><div class="n"></div><p><strong>Start or continue treatment straight away</strong> and take it every day throughout pregnancy and breastfeeding. Keep your viral load tests.</p></div>
+    <div class="step"><div class="n"></div><p><strong>Deliver in a health facility</strong> so that skilled staff can care for you and your baby.</p></div>
+    <div class="step"><div class="n"></div><p><strong>Baby receives preventive medicine</strong> soon after birth, for the period the health worker advises.</p></div>
+    <div class="step"><div class="n"></div><p><strong>Baby is tested</strong> from about six weeks of age, and again at the times your clinic schedules, including after breastfeeding stops.</p></div>
+    <div class="step"><div class="n"></div><p><strong>Feeding:</strong> under Nigeria's national guidelines, mothers on treatment are generally supported to breastfeed, with breast milk only for the first six months. Follow your clinic's advice for you and your baby.</p></div>
+  </div>
+
+  <div class="grid2" style="margin-top:5mm">
+    <div class="card"><h3>For fathers and families</h3><p style="margin:0">Go to antenatal visits, test together, remind her about medicine and appointments, and protect her privacy. Support is part of prevention.</p></div>
+    <div class="card red"><h3 style="color:var(--red)">Already pregnant and not tested?</h3><p style="margin:0">It is not too late. Test today at any antenatal clinic or health centre. Starting treatment at any stage still protects your baby.</p></div>
+  </div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>7</b></span></div>
+</section>
+
+<!-- 8. PREVENTION -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-shield"/></svg>
+  <div class="kicker">Staying HIV-negative</div>
+  <h2>Prevention has more options than ever</h2>
+  <p class="lead">There is no single right choice. A health worker can help you pick what fits your life.</p>
+
+  <div class="grid2" style="gap:5mm">
+    <div class="card"><div class="icon-row" style="margin:0"><svg class="icon"><use href="#i-condom"/></svg><div><h3 style="margin-top:0">Condoms</h3><p style="margin:0">Used correctly every time, condoms protect against HIV, other sexually transmitted infections and unplanned pregnancy. Free at many health facilities.</p></div></div></div>
+    <div class="card"><div class="icon-row" style="margin:0"><svg class="icon"><use href="#i-pill"/></svg><div><h3 style="margin-top:0">PrEP pills</h3><p style="margin:0">Pre-exposure prophylaxis: a daily tablet for HIV-negative people at higher risk. Highly effective when taken as prescribed. Requires regular HIV tests.</p></div></div></div>
+    <div class="card"><div class="icon-row" style="margin:0"><svg class="icon"><use href="#i-vial"/></svg><div><h3 style="margin-top:0">The 6-monthly injection</h3><p style="margin:0">Lenacapavir, an HIV prevention injection given twice a year, recommended by WHO in 2025. Nigeria began a pilot rollout in selected states in 2026. A negative HIV test is needed before every injection. Ask if it is available near you.</p></div></div></div>
+    <div class="card red"><div class="icon-row" style="margin:0"><svg class="icon"><use href="#i-clock"/></svg><div><h3 style="margin-top:0;color:var(--red)">PEP: within 72 hours</h3><p style="margin:0">Post-exposure prophylaxis: a 28-day course of medicine after a possible exposure, such as sexual assault, a condom breaking or a needle injury. <strong>Start as soon as possible, and no later than 72 hours.</strong> Go to a hospital emergency unit.</p></div></div></div>
+  </div>
+
+  <h3 style="margin-top:6mm">Other ways to lower risk</h3>
+  <ul class="clean">
+    <li><strong>Treatment as prevention:</strong> a partner living with HIV who is undetectable does not pass on HIV through sex.</li>
+    <li><strong>Test together</strong> with a partner, and get any other sexually transmitted infection treated promptly.</li>
+    <li><strong>Never share</strong> needles, razor blades or tools used for tattoos, piercing or traditional marks.</li>
+    <li><strong>Voluntary medical male circumcision</strong> by trained health workers partly reduces men's risk of HIV.</li>
+  </ul>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>8</b></span></div>
+</section>
+
+<!-- 9. STIGMA: MYTHS AND FACTS -->
+<section class="page">
+  <div class="band"></div>
+  <svg class="pageicon"><use href="#i-people"/></svg>
+  <div class="kicker">Ending stigma</div>
+  <h2>Myths, facts and kindness</h2>
+  <p class="lead">Fear and shame stop people from testing and from staying on treatment. Kindness brings them in.</p>
+
+  <table class="mf">
+    <tr><td class="myth"><span class="lbl">MYTH</span>HIV can be cured by prayer, herbs or special drinks.</td><td class="fact"><span class="lbl">FACT</span>There is no cure yet. Daily treatment controls HIV for life. Faith and treatment can go together; never stop your drugs.</td></tr>
+    <tr><td class="myth"><span class="lbl">MYTH</span>A person with HIV always looks sick and thin.</td><td class="fact"><span class="lbl">FACT</span>Most people living with HIV look and feel well. Only a test can tell.</td></tr>
+    <tr><td class="myth"><span class="lbl">MYTH</span>People with HIV cannot marry or have children.</td><td class="fact"><span class="lbl">FACT</span>With treatment, people living with HIV marry, work and have HIV-free children.</td></tr>
+    <tr><td class="myth"><span class="lbl">MYTH</span>You can get HIV from sharing food, toilets or mosquito bites.</td><td class="fact"><span class="lbl">FACT</span>HIV does not spread through everyday contact. Eat, work, worship and live together freely.</td></tr>
+    <tr><td class="myth"><span class="lbl">MYTH</span>HIV only affects certain kinds of people.</td><td class="fact"><span class="lbl">FACT</span>Anyone can get HIV. Testing is for everyone, and nobody deserves blame.</td></tr>
+  </table>
+
+  <h3>How to support someone living with HIV</h3>
+  <div class="grid2" style="gap:2mm 7mm">
+    <div class="icon-row"><svg class="icon" style="width:10mm;height:10mm"><use href="#i-check"/></svg><p>Listen without judging, and keep what they share private.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:10mm;height:10mm"><use href="#i-check"/></svg><p>Remind and encourage them about medicine and appointments.</p></div>
+    <div class="icon-row"><svg class="icon" style="width:10mm;height:10mm"><use href="#i-check"/></svg><p>Say "person living with HIV", not "victim" or "AIDS patient".</p></div>
+    <div class="icon-row"><svg class="icon" style="width:10mm;height:10mm"><use href="#i-check"/></svg><p>Include them at meals, work, church, mosque and family events.</p></div>
+  </div>
+  <div style="display:grid;grid-template-columns:30mm 1fr;gap:5mm;margin-top:2mm;align-items:center">
+    <div><img class="photo" src="img/speaker.jpg" style="height:38mm;object-position:top" alt="NHF health educator speaking at an outreach"><p class="caption">Health education at an NHF outreach, Sapele.</p></div>
+    <div class="callout teal" style="margin:0"><strong>Everyone has a part to play.</strong> Parents, teachers, pastors, imams, traditional rulers, market leaders and health workers can all help end stigma: talk openly about HIV, encourage testing, and welcome people living with HIV as full members of the community.</div>
+  </div>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>9</b></span></div>
+</section>
+
+<!-- 10. WHERE TO GET HELP + ABOUT + REFERENCES -->
+<section class="page">
+  <div class="band"></div>
+  <div class="kicker">Where to go</div>
+  <h2>Where to get help in Delta State</h2>
+  <div class="grid3" style="margin:3mm 0 4mm">
+    <div class="tile" style="padding:4mm"><svg><use href="#i-hospital"/></svg><strong>Teaching and general hospitals</strong><br>HIV testing and ART clinics, including DELSUTH, Oghara</div>
+    <div class="tile" style="padding:4mm"><svg><use href="#i-hospital"/></svg><strong>Primary health centres</strong><br>Testing, antenatal care and referral in your community</div>
+    <div class="tile" style="padding:4mm"><svg><use href="#i-tent"/></svg><strong>Community outreaches</strong><br>Free health checks; follow NHF for upcoming dates</div>
+  </div>
+
+  <div class="grid2" style="grid-template-columns:1.2fr 1fr;align-items:start">
+    <div>
+      <img class="photo" src="img/team.jpg" style="height:44mm" alt="Napoleon Healthcare Foundation outreach team">
+      <p class="caption">The NHF outreach team with partners at a community health outreach in Sapele.</p>
+      <h3>About Napoleon Healthcare Foundation</h3>
+      <p style="font-size:10.4pt">A Nigerian community-health NGO (CAC/IT/NO 85319) bringing free medical outreach, screening, eye and dental care, maternal and child health support and health education to underserved communities across Delta State and the South-South. <strong>Bringing healthcare closer to communities.</strong></p>
+    </div>
+    <div class="card" style="text-align:center">
+      <img src="img/qr.svg" style="width:34mm;height:34mm;display:block;margin:0 auto 3mm" alt="QR code to napoleonhealthcarefoundation.org">
+      <p style="font-size:10pt;margin-bottom:2mm"><strong>napoleonhealthcarefoundation.org</strong></p>
+      <p style="font-size:10pt;margin-bottom:2mm">WhatsApp (private questions):<br><strong>0708 472 1554</strong></p>
+      <p style="font-size:10pt;margin:0">info@napoleonhealthcarefoundation.org<br>Facebook: Napoleon HealthCare Foundation · X: @Napoleon_NF</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:1mm">Sources</h3>
+  <div class="refs">
+    <p>Federal Ministry of Health (2020) <em>National guidelines for HIV prevention, treatment and care</em>. Abuja: National AIDS and STIs Control Programme.</p>
+    <p>Rodger, A.J. et al. (2019) 'Risk of HIV transmission through condomless sex in serodifferent gay couples with the HIV-positive partner taking suppressive antiretroviral therapy (PARTNER): final results of a multicentre, prospective, observational study', <em>The Lancet</em>, 393(10189), pp. 2428–2438. doi:10.1016/S0140-6736(19)30418-0.</p>
+    <p>UNAIDS (2026) <em>Ending AIDS starts with access: World AIDS Day report 2026</em>. Geneva: Joint United Nations Programme on HIV/AIDS.</p>
+    <p>World Health Organization (2021) <em>Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring</em>. Geneva: WHO.</p>
+    <p>World Health Organization (2025) <em>Guidelines on lenacapavir for HIV prevention and recommendations on the use of HIV testing strategies for long-acting injectable pre-exposure prophylaxis</em>. Geneva: WHO.</p>
+  </div>
+  <p style="font-size:8.6pt;color:var(--muted);margin-top:3mm"><strong>Disclaimer:</strong> this guide is for general health education and does not replace advice from a qualified health worker. Services and availability may change; please confirm with your nearest health facility. Published by Napoleon Healthcare Foundation for World AIDS Day, 1 December 2026.</p>
+  <div class="footer"><span>Napoleon Healthcare Foundation · World AIDS Day 2026</span><span><b>10</b></span></div>
+</section>
+
+</body>
+</html>
