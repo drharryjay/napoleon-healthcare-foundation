@@ -37,7 +37,7 @@ Every piece of content should land on at least one of these three words.
 | Communication | Approves clinical content and any use of the DELSUTH name/logo | Produces and posts content; tags DELSUTH; shares drafts for sign-off |
 | Bundled screening | Clinical oversight | BP, blood sugar, eye checks (NHF's existing outreach services) so attending carries no label |
 
-Ground rules: (1) get written or WhatsApp approval from the HIV team lead before using the DELSUTH logo on NHF materials; (2) no photography inside the ART clinic or of any person receiving a test result; (3) every published number comes from the DELSUTH team in aggregate form; (4) a short MoU or letter of collaboration before the first joint community outreach, so the partnership is documented for future grants.
+Ground rules: (1) campaign posters carry the NHF logo only; the DELSUTH logo appears only on the post-event report, with the HIV team's approval; (2) no photography inside the ART clinic or of any person receiving a test result; (3) every published number comes from the DELSUTH team in aggregate form; (4) a short MoU or letter of collaboration before the first joint community outreach, so the partnership is documented for future grants.
 
 > **Figures to verify before posting:** the Nigerian PLHIV and on-treatment figures differ between sources (1.6 million vs 1.9 million on ART). Use "about two million Nigerians live with HIV" and "most are on treatment" unless DELSACA or NACA gives you a current figure. Confirm whether Delta State is among the lenacapavir pilot states before saying it is available locally.
 
@@ -93,7 +93,7 @@ Visual system: NHF navy and white with a single red ribbon accent; DejaVu Serif 
 | 1 | **Ending AIDS starts with access.** | "Access to a test. Access to treatment. Access to care without stigma." | "World AIDS Day, 1 December 2026" |
 | 2 | **Know your status.** | "HIV testing is quick, confidential and free in government facilities." | "Find a testing point: napoleonhealthcarefoundation.org" |
 | 3 | **Free HIV testing near you** | "DELSUTH, Oghara (HIV testing and ART clinic), any government health facility, and upcoming NHF and DELSUTH community outreaches." Confirm clinic days and hours with the HIV team before posting. | WhatsApp 0708 472 1554 |
-| 7 | **Equity. Ownership. Sustainability.** | Three panels: "Equity: care for the farthest village." "Ownership: our state, our hospitals, our communities." "Sustainability: services that outlive donor cycles." | "Ending AIDS starts with access." Co-branded NHF and DELSUTH (with approval) |
+| 7 | **Equity. Ownership. Sustainability.** | Three panels: "Equity: care for the farthest village." "Ownership: our state, our hospitals, our communities." "Sustainability: services that outlive donor cycles." | "Ending AIDS starts with access." NHF logo only |
 | 4 | **Prayer or drugs? Keep both.** | "Faith gives strength. ART keeps the virus down. Never stop your HIV drugs." | "Talk to your clinic before any change." |
 | 5 | **Every baby can be born HIV-free.** | "Test at antenatal. Start treatment early. Keep baby's follow-up appointments." | "Ask at your antenatal clinic today." |
 | 6 | **U = U** | "Undetectable means untransmittable. Treatment is prevention." | "Stay on treatment. Check your viral load." |
@@ -231,7 +231,7 @@ After-action report for World AIDS Day: by 10 December. Quarterly joint review w
 | Carousel (6 slides) | | 1 Dec, 8 am |
 | Video (motion-graphics version) + captions + thumbnail | | 1 Dec, 10 am |
 | PDF guide uploaded to website | | 1 Dec, 12 noon |
-| Get DELSUTH HIV team approval for co-branding and testing-point wording | | 1 Dec, 9 am |
+| Confirm testing-point wording with DELSUTH HIV team | | 1 Dec, 9 am |
 | Confirm ART/HTS clinic days and hours at DELSUTH | | 1 Dec, 11 am |
 | Agree date and site for joint outreach no. 1 | | 5 Dec |
 | Draft letter of collaboration / MoU | | 12 Dec |
