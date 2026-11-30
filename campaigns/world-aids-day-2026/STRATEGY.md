@@ -2,7 +2,9 @@
 
 **Date of observance:** Tuesday, 1 December 2026
 **Official global theme (UNAIDS/WHO):** *"Ending AIDS starts with access."*
+**Local theme (DELSUTH HIV Management Team with the Department of Community Medicine, DELSUTH):** *"Ending AIDS starts with access: Equity, Ownership, and Sustainability."*
 **NHF campaign line:** *"Access is life. Test. Treat. Stay."*
+**Clinical partner:** DELSUTH HIV Management Team (testing, treatment, linkage) and the Department of Community Medicine, DELSUTH (community outreach, M&E). NHF leads community mobilisation, communication and outreach logistics.
 **Campaign hashtags:** #WorldAIDSDay #WAD2026 #EndingAIDSStartsWithAccess #NHFCares #KnowYourStatus #UequalsU
 **Prepared:** 30 November 2026
 
@@ -18,12 +20,31 @@ There is also genuine good news to share: Nigeria began piloting **lenacapavir**
 
 **Our angle as a community-health NGO:** access is not only about drugs existing in Abuja; it is about whether a farmer in Oghara, a pregnant woman in a riverine community, or a young person in Sapele can reach a test, a result, and a clinic without fear, cost or stigma. That is exactly NHF's work: *bringing healthcare closer to communities.*
 
+**How the local theme maps onto the funding crisis:**
+- **Equity:** the rural, the poor, women, young people and key populations must reach services as easily as townspeople do. NHF's outreach model is equity in practice.
+- **Ownership:** with donors pulling back, Nigerians (state government, hospitals, communities, faith leaders, private sector, diaspora) must own the response. A teaching hospital and a local NGO working together is ownership in practice.
+- **Sustainability:** services must survive beyond donor cycles: state budget lines, integration of HIV into PHC and routine outreach, trained community volunteers, and people staying on treatment for life.
+
+Every piece of content should land on at least one of these three words.
+
+## 1a. Partnership with DELSUTH: roles and ground rules
+
+| Area | DELSUTH HIV Management Team / Community Medicine | Napoleon Healthcare Foundation |
+|------|------------------------------------------|--------------------------------|
+| HIV testing services (HTS) | Trained counsellors, test kits, national algorithm, result giving | Venue, crowd mobilisation, registration desk, logistics, refreshments |
+| Linkage to care | Same-day ART enrolment at DELSUTH ART clinic or nearest comprehensive site; referral slips | Transport support for newly diagnosed clients where funds allow; follow-up phone reminders with consent |
+| Data | Owns all client-level data (HTS registers, NHMIS/DHIS2 reporting) | Receives only aggregate, de-identified numbers for reports and posts |
+| Communication | Approves clinical content and any use of the DELSUTH name/logo | Produces and posts content; tags DELSUTH; shares drafts for sign-off |
+| Bundled screening | Clinical oversight | BP, blood sugar, eye checks (NHF's existing outreach services) so attending carries no label |
+
+Ground rules: (1) get written or WhatsApp approval from the HIV team lead before using the DELSUTH logo on NHF materials; (2) no photography inside the ART clinic or of any person receiving a test result; (3) every published number comes from the DELSUTH team in aggregate form; (4) a short MoU or letter of collaboration before the first joint community outreach, so the partnership is documented for future grants.
+
 > **Figures to verify before posting:** the Nigerian PLHIV and on-treatment figures differ between sources (1.6 million vs 1.9 million on ART). Use "about two million Nigerians live with HIV" and "most are on treatment" unless DELSACA or NACA gives you a current figure. Confirm whether Delta State is among the lenacapavir pilot states before saying it is available locally.
 
 ## 2. Campaign objectives (SMART)
 
 1. **Awareness:** reach at least 20,000 people across Facebook, X, Instagram, WhatsApp and YouTube between 1 and 7 December.
-2. **Action:** direct at least 200 people to a free HIV testing point (NHF outreach, PHC, or DELSUTH HCT/ART clinic) via the website guide or WhatsApp line.
+2. **Action:** test at least 300 people through joint NHF and DELSUTH community outreaches by 31 January 2027, with every person who tests positive linked to ART within 7 days (target: 100% linkage, measured by DELSUTH).
 3. **Retention:** deliver a clear "do not stop your drugs" message to people already on ART, countering the faith-healer drift.
 4. **Credibility and partnership:** publish one evidence-based website resource (the PDF guide) and open at least three partner conversations (DELSACA, a PHC, a church/mosque or school).
 
@@ -54,7 +75,8 @@ All times WAT. Post natively on each platform (upload the image/video, do not ju
 | **1:00 pm** | "Where to test for free in Delta State" poster + link to PDF guide on website | All + WhatsApp broadcast | Poster 3 + PDF |
 | **3:00 pm** | Myth vs Fact poster ("Prayer or drugs? Both, but never stop your drugs.") | Facebook, Instagram, X | Poster 4 |
 | **5:00 pm** | Mothers and babies: PMTCT poster (ties into NHF's maternal and child health work) | Facebook, Instagram | Poster 5 |
-| **7:00 pm** | Facebook/Instagram Live or X Space, 20 to 30 minutes: "Ask the Doctor: HIV in 2026" with Dr Harriet and one ART clinic colleague | Facebook Live, Instagram Live | Live session card |
+| **During the DELSUTH programme** | Live coverage of the DELSUTH event: share the official DELSUTH flyer (credited) in the morning; 3 to 5 photos of the keynote and audience (wide shots, no clients); one 30 to 45 second clip of the keynote's strongest line; quote card from the keynote | Facebook, Instagram Stories, X, WhatsApp Status | DELSUTH flyer, event photos, keynote clip |
+| **7:00 pm** | Facebook/Instagram Live or X Space, 20 to 30 minutes: "Ask the Doctor: HIV in 2026" with Dr Harriet and a member of the DELSUTH HIV Management Team | Facebook Live, Instagram Live | Live session card |
 | **9:00 pm** | Thank-you post with day highlights, link to guide, "share this with one person" | All | Recap graphic |
 
 **Engagement routine:** assign one team member to reply to every comment within two hours. Prepared response for personal disclosures in comments: thank them, do not repeat their status publicly, move to DM or WhatsApp. Hide (do not argue with) stigmatising comments; respond once publicly with a fact if it helps others.
@@ -70,7 +92,8 @@ Visual system: NHF navy and white with a single red ribbon accent; DejaVu Serif 
 | 0 | *Tomorrow is World AIDS Day.* | "Ending AIDS starts with access." | "Stay with us." |
 | 1 | **Ending AIDS starts with access.** | "Access to a test. Access to treatment. Access to care without stigma." | "World AIDS Day, 1 December 2026" |
 | 2 | **Know your status.** | "HIV testing is quick, confidential and free in government facilities." | "Find a testing point: napoleonhealthcarefoundation.org" |
-| 3 | **Free HIV testing near you** | List: PHCs, DELSUTH Oghara HCT clinic, NHF outreach points (confirm addresses) | WhatsApp 0708 472 1554 |
+| 3 | **Free HIV testing near you** | "DELSUTH, Oghara (HIV testing and ART clinic), any government health facility, and upcoming NHF and DELSUTH community outreaches." Confirm clinic days and hours with the HIV team before posting. | WhatsApp 0708 472 1554 |
+| 7 | **Equity. Ownership. Sustainability.** | Three panels: "Equity: care for the farthest village." "Ownership: our state, our hospitals, our communities." "Sustainability: services that outlive donor cycles." | "Ending AIDS starts with access." Co-branded NHF and DELSUTH (with approval) |
 | 4 | **Prayer or drugs? Keep both.** | "Faith gives strength. ART keeps the virus down. Never stop your HIV drugs." | "Talk to your clinic before any change." |
 | 5 | **Every baby can be born HIV-free.** | "Test at antenatal. Start treatment early. Keep baby's follow-up appointments." | "Ask at your antenatal clinic today." |
 | 6 | **U = U** | "Undetectable means untransmittable. Treatment is prevention." | "Stay on treatment. Check your viral load." |
@@ -141,17 +164,54 @@ All facts must cite WHO, UNAIDS, NACA or national guidelines. Reading level: gen
 > *Napoleon Healthcare Foundation: bringing healthcare closer to communities.*
 > #WorldAIDSDay #EndingAIDSStartsWithAccess #NHFCares
 
-## 9. Additional plans (beyond the day)
+## 9. Follow-up plan with the DELSUTH HIV Management Team (December 2026 to March 2027)
 
-1. **Community testing outreach (within 2 weeks):** partner with DELSACA and a PHC for a one-day HIV testing and counselling outreach, bundled with blood pressure, blood sugar and eye screening so attending does not label anyone. Requires trained HTS counsellors, test kits through DELSACA/state programme, written linkage to ART clinic, and confidentiality protocols. Do not announce testing until kits and counsellors are confirmed.
-2. **"Stay on Treatment" faith-leader dialogue:** a session with pastors and imams in Oghara and environs; the evidence shows faith-healer substitution is a growing problem in 2026. Message: pray and take your drugs.
-3. **Antenatal PMTCT push:** with MWAN Delta, a short talk series in antenatal clinics; aligns with NHF's maternal and child health work.
-4. **Schools and youth:** HIV and prevention talks in secondary schools and tertiary institutions (age-appropriate, with school approval), including PrEP and lenacapavir awareness for older youth.
-5. **16 Days of Activism link (25 Nov to 10 Dec):** posts on how gender-based violence increases HIV risk for women and girls; close on Human Rights Day (10 Dec) with "health access is a right."
-6. **Health Hub article:** convert the PDF guide into a permanent, search-friendly web article on the NHF site (HIV testing in Delta State, U = U, PMTCT), improving year-round search and AI-search visibility.
-7. **Advocacy brief:** a 2-page policy note to Delta State House of Assembly Health Committee and Ministry of Health on domestic HIV financing after donor cuts (state budget line for test kits and viral load, PHC integration). This fits Dr Harriet's health systems expertise and NHF's credibility.
-8. **Fundraising ask:** "₦5,000 tests 5 people" style micro-giving appeal tied to the outreach (confirm actual unit costs before publishing any figure).
-9. **Monitoring and evaluation:** track reach, engagement, video views and watch time, guide downloads (Netlify analytics), WhatsApp enquiries, referrals to testing; write a one-page after-action report by 10 December and add results to the website Impact page only once verified.
+The follow-up plan is organised under the three pillars of the local theme, so that every activity can be reported against it in the after-action report and in future grant proposals.
+
+### Pillar 1: Equity (reaching those furthest from care)
+
+1. **Joint community HIV testing outreach no. 1 (target: week of 8 to 13 December):** DELSUTH HTS counsellors test; NHF mobilises, registers, and provides the bundled BP, blood sugar and eye screening so attending carries no label. Proposed site: a market or community hall in Oghara or a nearby riverine/rural community chosen with Community Medicine based on known low testing coverage. Same-day linkage to the DELSUTH ART clinic for anyone reactive, with a named linkage officer and an escort or transport support. Do not announce dates or services publicly until the HIV team confirms kits, counsellors and the site.
+2. **Monthly outreach rhythm (January to March 2027):** one joint outreach per month, rotating communities, using the same model. Add HIV testing to NHF's existing outreach template so it becomes routine, not a one-off event.
+3. **Women and mothers:** with MWAN Delta and DELSUTH antenatal services, run short PMTCT talks in antenatal clinics and at community outreaches; encourage partner testing. This aligns with NHF's maternal and child health work.
+4. **Young people:** school and campus talks (age-appropriate, with approval) on testing, condoms, PrEP and PEP; youth-friendly testing hours at outreaches.
+5. **Retention, not only diagnosis:** with consent, NHF volunteers make reminder calls or WhatsApp check-ins for clients newly linked at outreaches (DELSUTH shares contacts only where the client agrees). Target: 90% of newly linked clients still on treatment at 3 months.
+
+### Pillar 2: Ownership (Nigerians owning the response)
+
+6. **Faith-leader dialogue, "Pray and take your drugs":** a half-day session with pastors, imams and traditional leaders in Ethiope West, co-facilitated by the DELSUTH HIV team and NHF, responding to the 2026 trend of patients abandoning ART for faith healers. Output: faith leaders agree to announce testing outreaches and refer members to the clinic.
+7. **Community health volunteers:** train 10 to 15 NHF volunteers (with Community Medicine) as HIV peer educators and outreach mobilisers; this builds local capacity that stays after the campaign.
+8. **Local giving:** a transparent micro-giving appeal (e.g. sponsoring test kits, transport for linkage, or refreshments at outreaches), aimed at diaspora, churches, Rotary and local businesses. Publish unit costs only after confirming them with DELSUTH and suppliers.
+9. **Formalise the partnership:** a letter of collaboration or MoU between NHF and the DELSUTH HIV Management Team / Department of Community Medicine, covering roles, data sharing (aggregate only), branding and joint reporting. This strengthens both parties' grant applications.
+
+### Pillar 3: Sustainability (services that outlive donor cycles)
+
+10. **Advocacy brief (by end of January 2027):** a 2 to 4 page policy brief to the Delta State Ministry of Health, DELSACA and the House of Assembly Health Committee on domestic HIV financing after donor cuts: a protected state budget line for test kits, viral load and ART stock; HIV integration into PHC and the state health insurance scheme (DSCHC); and support for community-based testing. Co-authored with Community Medicine so it carries academic weight, using outreach data as local evidence.
+11. **Integration into routine outreach:** HIV testing becomes a standing service at every NHF outreach where DELSUTH counsellors can attend, rather than a December-only activity.
+12. **Evidence and publication:** with ethical approval from DELSUTH HREC, document the outreach model (yield, linkage, 3-month retention) as an operational research paper or conference abstract. This feeds the sustainability argument and the PhD/academic portfolio.
+13. **Grant readiness:** use the documented partnership, outreach numbers and policy brief to apply for small grants (e.g. Global Fund sub-recipients, embassy small grants, corporate CSR) for 2027 community testing.
+
+### Continuing communication
+
+14. **16 Days of Activism link (to 10 December):** posts on how gender-based violence raises HIV risk for women and girls; close on Human Rights Day (10 December) with "health access is a right."
+15. **Health Hub article:** convert the PDF guide into a permanent web article (HIV testing in Delta State, U = U, PMTCT), and post an outreach report after each joint outreach.
+16. **Keynote repurposing:** turn the DELSUTH keynote into a slide carousel, 3 to 4 short clips, and a written summary on the NHF website, credited to DELSUTH.
+
+### Monitoring and evaluation (shared indicators)
+
+| Indicator | Source | Target (to 31 March 2027) |
+|-----------|--------|---------------------------|
+| People tested at joint outreaches | DELSUTH HTS register (aggregate) | 300 or more |
+| Testing yield (% reactive) | DELSUTH | Report as found |
+| Linkage to ART within 7 days | DELSUTH ART clinic | 100% of reactive clients |
+| Retained on ART at 3 months | DELSUTH, NHF follow-up calls | 90% |
+| Pregnant women tested at outreaches | DELSUTH register | Report as found |
+| Faith leaders engaged | NHF attendance list | 20 |
+| Volunteers trained | NHF / Community Medicine | 10 to 15 |
+| Social reach on 1 to 7 December | Platform analytics | 20,000 |
+| Guide downloads | Netlify analytics | 500 |
+| Policy brief submitted | NHF | By 31 January 2027 |
+
+After-action report for World AIDS Day: by 10 December. Quarterly joint review with the DELSUTH team: end of March 2027. Add figures to the NHF website Impact page only after DELSUTH confirms them.
 
 ## 10. Ethical and safety checks (must pass before anything goes out)
 
@@ -171,7 +231,10 @@ All facts must cite WHO, UNAIDS, NACA or national guidelines. Reading level: gen
 | Carousel (6 slides) | | 1 Dec, 8 am |
 | Video (motion-graphics version) + captions + thumbnail | | 1 Dec, 10 am |
 | PDF guide uploaded to website | | 1 Dec, 12 noon |
-| Confirm testing locations with DELSUTH/PHC/DELSACA | | 1 Dec, 11 am |
+| Get DELSUTH HIV team approval for co-branding and testing-point wording | | 1 Dec, 9 am |
+| Confirm ART/HTS clinic days and hours at DELSUTH | | 1 Dec, 11 am |
+| Agree date and site for joint outreach no. 1 | | 5 Dec |
+| Draft letter of collaboration / MoU | | 12 Dec |
 | Live session guest confirmed | | 1 Dec, 2 pm |
 | Comment moderation rota | | All day |
 | After-action report | | 10 Dec |
