@@ -2,53 +2,58 @@
 // document (per-outreach reports for Ughelli, Buguma, and All Saints), the
 // 2025/2026 programme report (Ovu, School of the Deaf, Ejemuojavwe), and the
 // NHF Report on World Breastfeeding Week 2026, and the Ogbe-Ijaw Market
-// outreach figures reported by Dr. Harriet Akpughe (CEO) on 24 October 2026.
+// outreach figures reported by Dr. Harriet Akpughe (CEO) on 24 October 2026
+// and updated by her on 24 December 2026, together with the figures for the
+// Oghara outreach with ARD DELSUTH (7 December 2026).
 //
 // Derivations:
-// - People reached: 350 + 1,500 + 2,813 + 420 + 45 + 75 + 137 + 96 = 5,436 → "5,400+"
+// - People reached: 350 + 1,500 + 2,813 + 420 + 45 + 75 + 137 + 250 + 200 = 5,790
+//   → "5,700+"
 //   (WBW 2026 contributes 137: 30 Ejemuojavwe + 34 Ogharefe + 73 DELSUTH IWC.
 //   Mothers on the four DELSUTH wards who received infant care items are NOT
 //   counted — the report does not give a headcount for them.
-//   Ogbe-Ijaw contributes 96, its consultation count: no total attendance was
-//   reported, so the consultation figure is used as the conservative minimum.)
-// - General consultations: 350 + 1,500 + 2,813 + 75 + 31 + 96 = 4,865 → "4,800+"
+//   Ogbe-Ijaw contributes 250: attendance was reported as "over 250". Oghara
+//   contributes its 200 patients.)
+// - General consultations: 350 + 1,500 + 2,813 + 75 + 31 + 96 + 200 = 5,065 → "5,000+"
 //   (WBW 2026 contributes 31: 16 on 4 Aug, 15 on 6 Aug. Note these are counted
 //   consultations only — health-education attendance is tracked under people
 //   reached, not here.)
-// - Eye consultations: 132 + 550 + 819 = 1,501 → "1,500+" (Ogbe-Ijaw reported
-//   glasses given, not eye consultations, so it adds nothing here.)
-// - Glasses distributed: 115 + 500 + 84 = 699 → "690+"
-// - Dental care: 1,015 consultations + 127 scaling/polishing + 92 extractions → "1,000+"
-// - Screening tests: 52 glucose + 34 lipid profile + 44 HIV + 38 chest X-ray
-//   = 168 → "168+"; laboratory tests alone 52 + 34 + 44 = 130 → "130+".
-//   Counted from the Ogbe-Ijaw outreach (Oct 2026) only: earlier outreaches
-//   tested but did not record totals, so the cards say so.
+// - Eye consultations: 132 + 550 + 819 + 135 (Ogbe-Ijaw) + 25 (Oghara) = 1,661
+//   → "1,600+"
+// - Glasses distributed: 115 + 500 + about 55 = about 670 → "660+" (rounded
+//   down because the Ogbe-Ijaw count is approximate: Dr. Harriet corrected the
+//   84 reported on 24 October to about 55 on 24 December 2026.)
+// - Dental care: 1,015 consultations + 28 (Oghara) + 127 scaling/polishing + 92 extractions → "1,000+"
+// - Screening tests: 52 glucose + 34 lipid profile + 44 HIV + 76 chest X-ray
+//   + 16 cervical (Oghara) = 222 → "220+"; laboratory tests alone 52 + 34 + 44 = 130 → "130+".
+//   Counted from October 2026 (Ogbe-Ijaw and Oghara) only: most earlier
+//   outreaches tested but did not record totals, so the cards say so.
 // - Mosquito nets: 3,500+ (pre-existing verified figure; itemized events
 //   account for 1,700, plus Rotary Family Health Day and Safe Motherhood
 //   distributions)
 
 export const impactStats = [
   { label: "Communities Reached", value: "10+", note: "Communities and institutions across Delta and Rivers States." },
-  { label: "Patients Attended To", value: "5,400+", note: "Cumulative across all documented outreaches." },
-  { label: "Consultations Conducted", value: "4,800+", note: "General medical consultations across outreaches." },
+  { label: "Patients Attended To", value: "5,700+", note: "Cumulative across all documented outreaches." },
+  { label: "Consultations Conducted", value: "5,000+", note: "General medical consultations across outreaches." },
   { label: "Health Professionals Involved", value: "70+", note: "Volunteer doctors, nurses, and allied health workers." },
-  { label: "Screening Tests Done", value: "168+", note: "Glucose, lipid, HIV and chest X-ray tests, counted from October 2026." },
-  { label: "Eye Care Provided", value: "1,500+", note: "Eye consultations, plus 690+ glasses given free." },
+  { label: "Screening Tests Done", value: "220+", note: "Glucose, lipid, HIV, chest X-ray and cervical screening, counted from October 2026." },
+  { label: "Eye Care Provided", value: "1,600+", note: "People given eye care, plus 660+ glasses given free." },
   { label: "Dental Care Provided", value: "1,000+", note: "Consultations, cleaning, and extractions." },
   { label: "Mosquito Nets Distributed", value: "3,500+", note: "Long-lasting insecticide-treated nets." },
 ];
 
 export const dashboardStats = [
-  { label: "Documented outreaches", value: "10", note: "Community, market, school, church, and clinic-based programmes." },
+  { label: "Documented outreaches", value: "11", note: "Community, market, school, church, and clinic-based programmes." },
   { label: "Communities served", value: "10+", note: "Communities and institutions across Delta and Rivers States." },
-  { label: "People reached", value: "5,400+", note: "Cumulative attendance across documented outreaches." },
-  { label: "Consultations conducted", value: "4,800+", note: "General medical consultations recorded across outreaches." },
-  { label: "Eye care beneficiaries", value: "1,500+", note: "Eye consultations during outreach programmes." },
-  { label: "Glasses distributed", value: "690+", note: "Reading and prescription glasses provided free of charge." },
+  { label: "People reached", value: "5,700+", note: "Cumulative attendance across documented outreaches." },
+  { label: "Consultations conducted", value: "5,000+", note: "General medical consultations recorded across outreaches." },
+  { label: "Eye care beneficiaries", value: "1,600+", note: "People given eye care during outreach programmes." },
+  { label: "Glasses distributed", value: "660+", note: "Reading and prescription glasses provided free of charge." },
   { label: "Dental care beneficiaries", value: "1,000+", note: "Consultations, cleaning, and extractions." },
   { label: "Mosquito nets distributed", value: "3,500+", note: "Long-lasting insecticide-treated nets." },
   { label: "Laboratory tests", value: "130+", note: "Blood glucose, lipid profile and voluntary HIV tests, counted from October 2026." },
-  { label: "Chest X-rays", value: "38+", note: "On a mobile X-ray unit, counted from October 2026." },
+  { label: "Chest X-rays", value: "76+", note: "On a mobile X-ray unit, counted from October 2026." },
   { label: "Health professionals involved", value: "70+", note: "Volunteer doctors, nurses, and allied health workers." },
   { label: "Partners engaged", value: "10+", note: "Churches, Rotary clubs, schools, teaching hospitals, and health foundations." },
 ];
@@ -289,17 +294,17 @@ export const outreaches: Outreach[] = [
     title: "Free Medical Outreach, Ogbe-Ijaw Market",
     location: "Ogbe-Ijaw Market, Warri South LGA, Delta State",
     partner: "Kings and Queens Helping Hand Foundation and Endybekx Initiative for Children and Women Empowerment",
-    services: "Consultations, reading glasses, chest X-ray, blood glucose, lipid profile and voluntary HIV testing, blood pressure checks, free medication",
-    reached: "96 consultations",
+    services: "Consultations, eye care and glasses, chest X-ray, blood glucose, lipid profile and voluntary HIV testing, blood pressure checks, free medication",
+    reached: "Over 250 people",
     status: "Completed outreach — 24 October 2026",
     image: "/images/outreach/ogbe-01-outreach-tent.webp",
     story: {
       need: "Ogbe-Ijaw Market is a busy trading hub in Warri South, where traders and shoppers spend long days with little time to visit a clinic. High blood pressure and diabetes often cause no symptoms until they have already done damage, and difficulty reading small print is common from middle age.",
       response: "On Saturday 24 October 2026, which was also World Polio Day, NHF jointly organised a free medical outreach inside the market with Kings and Queens Helping Hand Foundation and Endybekx Initiative for Children and Women Empowerment, bringing consultations, screening, a mobile X-ray unit, reading glasses and free medicines to where people work.",
-      servicesDetail: "96 medical consultations; 84 pairs of reading glasses given out; 38 chest X-rays on a mobile X-ray unit; 52 blood glucose tests; 34 rapid lipid profile tests; 44 voluntary rapid HIV tests; blood pressure checks; and free medication.",
-      reachedDetail: "96 people received a medical consultation and 84 received free reading glasses. 38 chest X-rays, 52 blood glucose tests, 34 lipid profile tests and 44 voluntary HIV tests were carried out. These are counts of services, so one person may appear in more than one.",
+      servicesDetail: "96 medical consultations; eye care for 135 people, with about 55 pairs of glasses given out; 76 chest X-rays on a mobile X-ray unit; 52 blood glucose tests; 34 rapid lipid profile tests; 44 voluntary rapid HIV tests; blood pressure checks; and free medication.",
+      reachedDetail: "Over 250 people attended. 96 received a medical consultation and 135 received eye care, with about 55 pairs of glasses given out. 76 chest X-rays, 15 of them with suspicious findings, 52 blood glucose tests, 34 lipid profile tests and 44 voluntary HIV tests were carried out. These are counts of services, so one person may appear in more than one.",
       partnerDetail: "Jointly organised by NHF, Kings and Queens Helping Hand Foundation, and Endybekx Initiative for Children and Women Empowerment, with volunteer doctors and health workers from the three organisations.",
-      lessons: "Bringing screening into the market drew strong take-up well beyond consultations: alongside 96 consultations, the team carried out 168 tests (52 blood glucose, 34 lipid profile, 44 voluntary HIV and 38 chest X-rays). Reading glasses were in especially high demand, with 84 pairs given, close to nine for every ten consultations, which points to a large unmet need for basic eye care among traders and shoppers.",
+      lessons: "Bringing screening into the market drew strong take-up well beyond consultations: alongside 96 consultations, the team carried out 206 tests (52 blood glucose, 34 lipid profile, 44 voluntary HIV and 76 chest X-rays). Eye care was in especially high demand: 135 people received it, more than came for a medical consultation, which points to a large unmet need for basic eye care among traders and shoppers.",
       next: "People whose glucose, lipid, HIV or chest X-ray results need further care are to be referred and followed up at nearby health facilities. Given the demand seen on the day, eye checks with reading glasses will be a priority service at future market outreaches.",
     },
     photos: [
@@ -314,6 +319,36 @@ export const outreaches: Outreach[] = [
       { src: "/images/outreach/ogbe-10-busy-outreach-tent.webp", alt: "Registration, screening and dispensing under the busy outreach tent, Ogbe-Ijaw Market" },
       { src: "/images/outreach/ogbe-11-free-medicines.webp", alt: "Free medicines laid out for dispensing at the Ogbe-Ijaw Market outreach" },
       { src: "/images/outreach/ogbe-01-outreach-tent.webp", alt: "NHF and partner teams under the outreach tent beside the NHF banner, Ogbe-Ijaw Market" },
+    ],
+  },
+  {
+    title: "Free Medical Outreach, Oghara",
+    location: "DELSUTH car park, Oghara, Delta State",
+    partner: "Association of Resident Doctors (ARD), DELSUTH",
+    services: "Medical consultations, eye care, ear care, dental care, cervical cancer screening",
+    reached: "200 patients",
+    status: "Completed outreach — 7 December 2026",
+    image: "/images/outreach/oghara-13-outreach-tents.webp",
+    story: {
+      need: "Eye, ear and dental problems, and cervical cancer screening, usually mean separate clinic visits, each with its own cost and waiting time. This outreach put those services in one place, free of charge, for the people of Oghara.",
+      response: "On Monday 7 December 2026, NHF joined the Association of Resident Doctors, Delta State University Teaching Hospital (ARD DELSUTH), for a free medical outreach to the Oghara community, held in the week of the association's 16th Annual General Meeting and Scientific Conference.",
+      servicesDetail: "Medical consultations for 200 patients; ear care for 40; dental care for 28; eye care for 25; and cervical cancer screening for 16.",
+      reachedDetail: "200 patients were seen. The ear, dental, eye and cervical screening figures are counts of services, so one person may appear in more than one.",
+      partnerDetail: "Delivered in collaboration with the Association of Resident Doctors (ARD), DELSUTH, with volunteers from both organisations.",
+    },
+    photos: [
+      { src: "/images/outreach/oghara-01-ear-care.webp", alt: "A volunteer wearing a headlight carries out ear care for a community member at the Oghara outreach" },
+      { src: "/images/outreach/oghara-04-medical-consultation.webp", alt: "A volunteer consulting a community member at the Oghara outreach" },
+      { src: "/images/outreach/oghara-03-dental-care.webp", alt: "A dental volunteer in mask and gloves treating a patient at the Oghara outreach" },
+      { src: "/images/outreach/oghara-02-blood-pressure-station.webp", alt: "A volunteer records a community member's details beside a blood pressure monitor at the Oghara outreach" },
+      { src: "/images/outreach/oghara-05-screening-table.webp", alt: "Volunteers attending to a woman at a screening table, Oghara outreach" },
+      { src: "/images/outreach/oghara-06-recording-results.webp", alt: "A volunteer writes up a community member's record at the Oghara outreach" },
+      { src: "/images/outreach/oghara-07-community-waiting-area.webp", alt: "Community members seated in the waiting area at the Oghara outreach" },
+      { src: "/images/outreach/oghara-08-addressing-community.webp", alt: "A volunteer speaks to community members in the waiting area, Oghara outreach" },
+      { src: "/images/outreach/oghara-12-free-medicines.webp", alt: "Volunteers at the medicines table, Oghara outreach" },
+      { src: "/images/outreach/oghara-09-team-nhf-banner.webp", alt: "Volunteers with the NHF banner at the Oghara outreach" },
+      { src: "/images/outreach/oghara-10-team-agm-banner.webp", alt: "The outreach team in front of the ARD DELSUTH AGM banner, Oghara" },
+      { src: "/images/outreach/oghara-13-outreach-tents.webp", alt: "Community members under the outreach tents beside the NHF banner, Oghara" },
     ],
   },
 ];

@@ -33,13 +33,13 @@ const ovuFeaturePhotos = [
   { src: "/images/outreach/ovu-e04.webp", alt: "Scene from the Ovu School Health Programme, May 2025" },
 ];
 
-// Latest outreach: leads with the doctors consulting, then screening and glasses.
+// Latest outreach: leads with care being given, then the community and team.
 const latestFeaturePhotos = [
-  { src: "/images/outreach/ogbe-05-one-to-one-consultation.webp", alt: "Dr Harriet Akpughe, NHF CEO, consulting a woman at the Ogbe-Ijaw Market outreach" },
-  { src: "/images/outreach/ogbe-04-consultation-nhf-banner.webp", alt: "Volunteer doctors consulting community members at tables beside the NHF banner, Ogbe-Ijaw Market" },
-  { src: "/images/outreach/ogbe-02-blood-glucose-test.webp", alt: "A volunteer checks an elderly woman's blood sugar with a finger-prick test at the Ogbe-Ijaw Market outreach" },
-  { src: "/images/outreach/ogbe-06-reading-glasses-fitted.webp", alt: "A man is fitted with free reading glasses while holding an NHF placard, Ogbe-Ijaw Market" },
-  { src: "/images/outreach/ogbe-01-outreach-tent.webp", alt: "NHF and partner teams under the outreach tent beside the NHF banner, Ogbe-Ijaw Market" },
+  { src: "/images/outreach/oghara-04-medical-consultation.webp", alt: "A volunteer consulting a community member at the Oghara outreach" },
+  { src: "/images/outreach/oghara-01-ear-care.webp", alt: "A volunteer wearing a headlight carries out ear care for a community member at the Oghara outreach" },
+  { src: "/images/outreach/oghara-03-dental-care.webp", alt: "A dental volunteer in mask and gloves treating a patient at the Oghara outreach" },
+  { src: "/images/outreach/oghara-07-community-waiting-area.webp", alt: "Community members seated in the waiting area at the Oghara outreach" },
+  { src: "/images/outreach/oghara-09-team-nhf-banner.webp", alt: "Volunteers with the NHF banner at the Oghara outreach" },
 ];
 
 // Photo band closing the page — a spread across several different outreaches
@@ -115,9 +115,9 @@ export function HomePage() {
       <Reveal className="feature-wrap">
         <section className="feature reverse">
           <div className="feature-copy">
-            <span className="eyebrow">Latest outreach · 24 October 2026</span>
-            <h2>Free Medical Outreach, Ogbe-Ijaw Market</h2>
-            <p>96 consultations and 84 pairs of free reading glasses in Warri South, with 38 chest X-rays, 52 blood glucose tests, 34 lipid profiles and 44 voluntary HIV tests, delivered with Kings and Queens Helping Hand Foundation and Endybekx Initiative for Children and Women Empowerment.</p>
+            <span className="eyebrow">Latest outreach · 7 December 2026</span>
+            <h2>Free Medical Outreach, Oghara</h2>
+            <p>200 patients seen in one day at DELSUTH, Oghara, with ear care for 40, dental care for 28, eye care for 25 and cervical cancer screening for 16, delivered with the Association of Resident Doctors (ARD), DELSUTH.</p>
             <LinkButton href="/stories">Read the Full Story</LinkButton>
           </div>
           <div className="feature-media">
